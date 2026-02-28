@@ -1,0 +1,188 @@
+baseURL: "https://your-future-url.com" # You will change this later
+languageCode: "en-us"
+title: "Sustainable Food Systems"
+theme: hugo-profile
+
+# Single language setup for now (Easier for beginners)
+defaultContentLanguage: "en"
+defaultContentLanguageInSubdir: false
+
+languages:
+  en:
+    languageName: "English"
+    weight: 1
+    contentDir: "content"
+    menu:
+      main:
+        - identifier: about
+          name: About
+          url: /#about
+          weight: 1
+        - identifier: experience
+          name: Roadmap
+          url: /#experience
+          weight: 2
+        - identifier: projects
+          name: Projects
+          url: /#projects
+          weight: 3
+        - identifier: education
+          name: Education
+          url: /#education
+          weight: 4
+        - identifier: blog
+          name: Thesis & Articles
+          url: /blogs
+          weight: 5
+        - identifier: contact
+          name: Contact
+          url: /#contact
+          weight: 6
+
+    params:
+      # --- HERO SECTION (Your Hook) ---
+      hero:
+        intro: "Hi, I am"
+        title: "Shengyi Jiang"  # CHANGE THIS TO YOUR REAL NAME
+        subtitle: "Bridging EU & China Agricultural Systems"
+        content: "Junior researcher focused on Sustainable Food Systems, Crop Modeling, and Agricultural Economics."
+        # image: /images/your-photo.jpg  <-- You will add your photo later
+        button:
+          name: "Download CV"
+          url: "#"
+          download: true
+
+      # --- ABOUT SECTION (Your Manifesto) ---
+      about:
+        enable: true
+        title: "Research Direction"
+        # image: "/images/me.png"
+        content: |-
+          My goal is to bridge agricultural systems, sustainability, and food economy between Europe and China.
+
+        skills:
+          enable: true
+          title: "Technical Stack:"
+          items:
+            - "Python (Data Analysis)"
+            - "R & Stata Statistics"
+            - "GIS Mapping"
+            - "Econometrics"
+            - "Agent-Based Model"
+            
+
+      # --- EXPERIENCE (Your Learning Roadmap) ---
+      # We use the 'Experience' section to show your Roadmap
+      experience:
+        enable: true
+        title: "My Learning Roadmap"
+        items:
+          - company: "Future Goal (2027)"
+            jobs:
+              - name: "PhD / Agri-Econ Specialist"
+                date: "Planned"
+                content: "Targeting research in AI-driven crop monitoring and policy analysis for the Sino-EU market."
+          
+          - company: "Current Phase (2026)"
+            jobs:
+              - name: "Master Thesis Research"
+                date: "Present"
+                content: "Diffusion of Sustainable Intensification Practices and their Potential Trade-offs with Landscape Diversity in the North China Plain, using an Agent-based Modeling Approach."
+          
+          - company: "University of Hohenheim"
+            jobs:
+              - name: "M.Sc. Student"
+                date: "2024 - Present"
+                content: "Focusing on Agricultural Economics and Sustainable Systems. Completed modules in Environmental Economics and Applied Data Science."
+
+      # --- PROJECTS (Your 3 Core Projects) ---
+      projects:
+        enable: true
+        title: "Selected Projects"
+        items:
+          - title: Master Thesis Overview
+            content: "Optimizing Nitrogen Efficiency: A comparative study of input usage."
+            #image: /images/projects/thesis-placeholder.jpg
+            badges:
+              - "Modeling"
+              - "Python"
+              - "Research"
+            links:
+              - icon: fab fa-github
+                url: https://github.com
+          
+          - title: Modeling Project
+            content: "Yield Prediction Model using Climate Data. Built with Python and calibrated for the Yangtze River Delta."
+            #image: /images/projects/model.jpg
+            badges:
+              - "Data Science"
+              - "Python"
+            links:
+              - icon: fab fa-github
+                url: https://github.com
+
+          - title: Agriculture System Analysis
+            content: "Article: Comparative Analysis of Smallholder Resilience in Sichuan vs. Mechanization in Netherlands."
+            #image: /images/projects/ag-analysis.jpg
+            badges:
+              - "Economics"
+              - "Policy"
+            links:
+              - icon: fab fa-github
+                url: https://github.com
+
+      # --- EDUCATION ---
+      education:
+        enable: true
+        index: false
+        items:
+          - title: "Master of Science in Agricultural Economics"
+            school:
+              name: "University of Hohenheim"
+              url: "https://www.uni-hohenheim.de/en/english"
+            date: "2024 - 2026"
+            GPA: "1.7"
+            content: |-
+              Specialization: Sustainable Agricultural Systems.
+          - title: "Bachelor of Science in International Trade and Economics"
+            school:
+              name: "Guangzhou Medicine University"
+            date: "2017 - 2021"
+
+      # --- ACHIEVEMENTS (Optional) ---
+      achievements:
+        enable: false # Set to true if you have awards
+
+      # --- CONTACT ---
+      contact:
+        enable: true
+        content: Open to collaboration on Sustainable Agricultural & Food Systems.
+        btnName: Email Me
+        btnLink: mailto:shengyi.jiang@uni-hohenheim.de
+
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+
+params:
+  # Design Settings
+  favicon: "/fav.png"
+  animate: true
+  font:
+    fontSize: 1rem
+  
+  navbar:
+    brandName: "Future Food Systems" # Top left logo text
+    stickyNavBar:
+      enable : true
+  
+  footer:
+    recentPosts: 
+      enable: true
+      title: "Recent Articles"
+    socialNetworks:
+      github: https://github.com/shengyijiang-rgb
+      linkedin: https://www.linkedin.com/in/shengyi-jiang-19991126abc/
+      
